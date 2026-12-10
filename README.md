@@ -2,7 +2,7 @@ China built about 34.5 million motor vehicles in 2025, 36% of the world's 96 mil
 
 ## What stands out
 
-- **China makes more than a third of the world's vehicles.** 34.5 million of 96 million in 2025, against 1.8 million of 56 million in 1999. Its share passed 20% in 2009 and has risen almost every year since.
+- **China makes more than a third of the world's vehicles.** 34.5 million of 96 million in 2025, against 1.8 million of 56 million in 1999. Its share passed 20% in 2009 and has risen overall since, with dips in a few years.
 - **China builds more than the next five countries put together.** The United States (10.2 million), Japan (8.4 million), India (6.5 million), Germany (4.1 million, cars only) and South Korea (4.1 million) add up to about 33 million.
 - **World output is back near its peak.** About 96 million vehicles in 2025, just under the 97 million of 2018 and 2017. It fell by a sixth in 2020, to 77 million.
 - **India has gone from also-ran to fourth.** 0.8 million vehicles in 2000, 6.5 million in 2025.
@@ -24,9 +24,9 @@ Country names are harmonised across years (Czech Republic and Czechia are both C
 
 ## Caveats
 
-- **Some country rows are partial counts.** OICA's all-vehicles tables count Germany's cars and light commercial vehicles only from 2010 and cars only from 2016, and France's cars and light commercial vehicles only from 2010. Heavy trucks and buses built in those two countries are missing from their rows (OICA's world total may still include them). A few smaller producers (Sweden, the Netherlands, Finland) are reported as cars only or once a year. The `note` column says which; the rows without a note are full counts.
-- **Vehicle types follow OICA's tables.** `all_vehicles` is OICA's headline figure (cars, light and heavy commercial vehicles, buses and coaches). The files give cars and light commercial vehicles separately; heavy trucks and buses are not split out here. In the United States, pickups and SUVs counted as light trucks fall under light commercial vehicles, so its car and van split is not comparable with Europe's.
-- **Later releases revise earlier years.** For each year this dataset uses OICA's latest table that contains it. OICA estimates some countries, and figures it marks N/A or Confidential are left out, so country coverage changes over time: Ukraine's rows stop after 2021 and Belarus's after 2022.
+- **Some country rows are partial counts.** OICA's all-vehicles tables count Germany's and France's cars and light commercial vehicles only from 2011 (OICA's notes say "as of 2011"), and Germany's cars only in most years from 2016. Heavy trucks and buses built in those two countries are missing from their rows (OICA's world total may still include them). A few smaller producers (Sweden, the Netherlands, Finland) are reported as cars only or once a year. The `note` column gives OICA's wording for each row; the rows without a note are full counts.
+- **Vehicle types follow OICA's tables.** `all_vehicles` is OICA's headline figure (cars, light and heavy commercial vehicles, buses and coaches). The files give cars and light commercial vehicles separately; heavy trucks and buses are not split out here. The United States split (1.3 million cars and 8.7 million light commercial vehicles in 2025) shows OICA counts light trucks such as pickups and SUVs as light commercial vehicles there, so it is not comparable with Europe's.
+- **Later releases revise earlier years.** For each year this dataset uses OICA's latest table that contains it. OICA estimates some countries, and figures it marks N/A or Confidential are left out, so country coverage changes over time: in the all-vehicles tables Ukraine's rows stop after 2021 and Belarus's after 2022 (some car and light commercial rows run later).
 - **A jump in China in 2009.** OICA's tables show China at 9.3 million in 2008 and 13.8 million in 2009. The dataset keeps the figures as published.
 - **Sales are registrations or estimates.** Many countries' sales figures are estimates rounded to the nearest thousand.
 - **Region names change.** The EU grew from 15 to 27 members and lost the UK, and OICA relabels its regions, so compare a named region across years with care. Use the country rows for long series.

@@ -183,7 +183,7 @@
           {
             "name": "vehicle_type",
             "type": "string",
-            "description": "'all_vehicles', 'cars' (new passenger car registrations or sales) or 'commercial_vehicles' (OICA's commercial vehicles: light and heavy; in the US and some other markets this includes pickups and SUVs classed as light trucks).",
+            "description": "'all_vehicles', 'cars' (new passenger car registrations or sales) or 'commercial_vehicles' (OICA's commercial vehicles: light and heavy; in the US OICA's figures show light trucks such as pickups and SUVs counted here).",
             "constraints": {
               "enum": [
                 "all_vehicles",
@@ -237,7 +237,7 @@
           {
             "name": "vehicle_type",
             "type": "string",
-            "description": "'all_vehicles', 'cars' (new passenger car registrations or sales) or 'commercial_vehicles' (OICA's commercial vehicles: light and heavy; in the US and some other markets this includes pickups and SUVs classed as light trucks).",
+            "description": "'all_vehicles', 'cars' (new passenger car registrations or sales) or 'commercial_vehicles' (OICA's commercial vehicles: light and heavy; in the US OICA's figures show light trucks such as pickups and SUVs counted here).",
             "constraints": {
               "enum": [
                 "all_vehicles",
@@ -389,7 +389,7 @@
     {
       "name": "china-share",
       "title": "China's share of world vehicle production",
-      "description": "China builds more than a third of the world's motor vehicles, up from 3% in 1999: about 1.8 million of 56 million then, and 34.5 million of 96 million in 2025. Its share passed 20% in 2009 and has risen almost every year since.",
+      "description": "China builds more than a third of the world's motor vehicles, up from 3% in 1999: about 1.8 million of 56 million then, and 34.5 million of 96 million in 2025. Its share passed 20% in 2009 and has risen overall since, with dips in a few years.",
       "resourceName": "china-share",
       "specType": "plot",
       "spec": {
