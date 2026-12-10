@@ -1,0 +1,51 @@
+# Re-fetches OICA's per-year production and sales tables (scripts/fetch.py asks oica.net's page for the list of
+# years and files, as the page's year picker does) and rebuilds data/*.csv. OICA publishes production for a year in
+# the autumn and sales in the spring, so this runs monthly (11th, UTC). When the data changed it passes the data
+# gate (datasets/datapressr) and is committed to main; an issue flags the quoted figures for an agent to update.
+# The fetch fails loudly on any HTTP error, a changed page or a broken download, and nothing is pushed if the
+# build or the gate fails.
+name: update
+on:
+  schedule:
+    - cron: "23 5 11 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the spreadsheet readers and the PDF text tool
+        run: |
+          python -m pip install --quiet openpyxl==3.1.5 xlrd==2.0.2
+          sudo apt-get install -y --no-install-recommends poppler-utils >/dev/null
+      - name: Fetch and build
+        run: |
+          python scripts/fetch.py
+          python scripts/build.py
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+      - name: Commit to main when the data changed; flag the quoted figures for an agent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Data unchanged; nothing to do"
+            git checkout -- archive/ 2>/dev/null || true
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Rebuild from new OICA tables"
+          git push origin HEAD:main
+          git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
+          python scripts/recompute.py > /tmp/recomputed.txt
+          gh issue create --title "vehicle-production-by-country data refreshed on $(date -u +%F): update the quoted figures" --body "The refresh found changed OICA data; the data gate passed and the data is on main. For an agent (no human review needed): update README.md (lede, What stands out, caveats), the datapackage.json description and the view titles, descriptions and chart labels (China's share and the 2025 labels in the share view, the year in the bar view's title, the top producers and the totals), and fact-check each changed headline number against python scripts/recompute.py. Diff: $(cat /tmp/stat.txt)"

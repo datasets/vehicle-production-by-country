@@ -1,0 +1,794 @@
+[
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2012",
+  "url": "https://oica.net/wp-content/uploads/2025/11/All-vehicles-2012.xlsx",
+  "file": "All-vehicles-2012.xlsx",
+  "sha256": "a84cf9e3094a1e5c708903acda33c6d63060863d7a7b2638a8864823f572501c",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2017",
+  "url": "https://oica.net/wp-content/uploads/2025/11/By-country-2017.xlsx",
+  "file": "By-country-2017.xlsx",
+  "sha256": "d3f0d7e20171d5764c23d4fb60a240169883e409f1612da2b066fd5527f537ef",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2018",
+  "url": "https://oica.net/wp-content/uploads/2025/11/By-country-2018.xls",
+  "file": "By-country-2018.xls",
+  "sha256": "6f348b8eb4d136927cbd29597ff8bfb477c32893fc4d69dc36f41196ada86287",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2019",
+  "url": "https://oica.net/wp-content/uploads/2025/11/By-country-2019.xlsx",
+  "file": "By-country-2019.xlsx",
+  "sha256": "1bd4a589134c48ef1f2352ce58cd6998f5e87f6e35fe7b5bda2d8a18e485052c",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2020",
+  "url": "https://oica.net/wp-content/uploads/2025/11/By-country-region-2020.xlsx",
+  "file": "By-country-region-2020.xlsx",
+  "sha256": "9f958f0ef4d3e1436bad914c07aafb745c5260f455dcca1acf063cf6a1dcdbdc",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2021",
+  "url": "https://oica.net/wp-content/uploads/2025/11/By-country-region-2021.xlsx",
+  "file": "By-country-region-2021.xlsx",
+  "sha256": "b5e7ebe1cb05ede15cb2a504dbda0d66f30905256b87e23ca683b6be7773923b",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2022",
+  "url": "https://oica.net/wp-content/uploads/2025/11/By-country-region-2022.xlsx",
+  "file": "By-country-region-2022.xlsx",
+  "sha256": "4b10c7a6470a1dbb59974602a081f62801d85a30651e0d81d711cfaca259e66b",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2023",
+  "url": "https://oica.net/wp-content/uploads/2025/10/By-country-region-2023.xlsx",
+  "file": "By-country-region-2023.xlsx",
+  "sha256": "3ca682492923793746da7ca8d9174bddca13d8fdb216b629752404df4c9eacce",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2024",
+  "url": "https://oica.net/wp-content/uploads/2025/10/By-country-region-2024.xlsx",
+  "file": "By-country-region-2024.xlsx",
+  "sha256": "76c2aed555d9d708f9713331748a78c00b92856076d4d1e8f0a4549672c3106a",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2013",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Cars-2013.xls",
+  "file": "Cars-2013.xls",
+  "sha256": "9ad593cbac7370428796cd25267d3c15cdb766c72e7eaf8d2507226f290a9f33",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2014",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Cars-2014-Sept.-15.xls",
+  "file": "Cars-2014-Sept.-15.xls",
+  "sha256": "502981de85fc7e51dc53898dab5bfd968d93eb9ee0e2e94a7e617197f0093832",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2015",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Cars-2015-Q4-March-16.xls",
+  "file": "Cars-2015-Q4-March-16.xls",
+  "sha256": "763b6d7f6b86e11e2836df636dc4f20b45eb91ffd657ea1d624d81eebf0ca60f",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2009",
+  "url": "https://oica.net/wp-content/uploads/2025/11/LCV-2008-2009-3.pdf",
+  "file": "LCV-2008-2009-3.pdf",
+  "sha256": "561799c967c3990060a98726d3d5a2ad164d7cc1254e26c01dc2bccdaf71c044",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2012",
+  "url": "https://oica.net/wp-content/uploads/2025/11/LCV-2012.xlsx",
+  "file": "LCV-2012.xlsx",
+  "sha256": "c70bee30c47917162b175c4e4894da7e3224cca654572ad26d19b73f4554fae8",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2013",
+  "url": "https://oica.net/wp-content/uploads/2025/11/LCV-20131.xls",
+  "file": "LCV-20131.xls",
+  "sha256": "91566ee6e518a0458c3fd9badec2ec0a396a3f11687850a3b46830a3b03dcddc",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2014",
+  "url": "https://oica.net/wp-content/uploads/2025/11/LCV-2014-Aug.15.xls",
+  "file": "LCV-2014-Aug.15.xls",
+  "sha256": "2b4c69c4ba9a85c5c45a3ac6e077994c3d2c8950794614684818b6929bbaa5e9",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2015",
+  "url": "https://oica.net/wp-content/uploads/2025/11/LCV-2015-Q4-March-16.xls",
+  "file": "LCV-2015-Q4-March-16.xls",
+  "sha256": "f4fa390fcfd1a33771c24a9c01a986280923a9c6d5d2596e1ffff81b5c5dda03",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2017",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Light-Commercial-Vehicles-2017.xlsx",
+  "file": "Light-Commercial-Vehicles-2017.xlsx",
+  "sha256": "5a5626e7bce47abf5e7e7f471d7b55524603f6358942348fcfd46490a9723eae",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2018",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Light-Commercial-Vehicles-2018.xlsx",
+  "file": "Light-Commercial-Vehicles-2018.xlsx",
+  "sha256": "cdd6b006c2680b78a1c9f9f1131dc20a2cebf9df92d5241282b0c53abe3ab3b4",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2019",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Light-Commercial-Vehicles-2019.xlsx",
+  "file": "Light-Commercial-Vehicles-2019.xlsx",
+  "sha256": "b7e1864791fea494dd71ae6eb6cc340ab7a350af56ffe6dd59604136af2d583d",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2020",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Light-Commercial-Vehicles-2020.xlsx",
+  "file": "Light-Commercial-Vehicles-2020.xlsx",
+  "sha256": "c3ed864a66ec0873fab36265ba8a364340308812b558e42fbf5ec68196e9e3db",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2021",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Light-Commercial-Vehicles-2021.xlsx",
+  "file": "Light-Commercial-Vehicles-2021.xlsx",
+  "sha256": "05b32898bdd4c2f88ce541510b9acbb2ead48d4021df12c444c3bda6757a6987",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2022",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Light-Commercial-Vehicles-2022.xlsx",
+  "file": "Light-Commercial-Vehicles-2022.xlsx",
+  "sha256": "db786d3ec69553bcbe922290183e7ff2a9f36ce2868bb40115c3b786dd1ed0da",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2023",
+  "url": "https://oica.net/wp-content/uploads/2025/10/Light-Commercial-Vehicles-2023.xlsx",
+  "file": "Light-Commercial-Vehicles-2023.xlsx",
+  "sha256": "5afe1e5dea5d47d12d993413e7510000a4a06ec1a5fcfeb53418585e7de2ad3d",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2024",
+  "url": "https://oica.net/wp-content/uploads/2025/10/Light-Commercial-Vehicles-2024.xlsx",
+  "file": "Light-Commercial-Vehicles-2024.xlsx",
+  "sha256": "b69e40f975f1fbd45dedf6c4a38620b3af70414f1bdb8aba847813acf8f66f3e",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2016",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Light-Commercial-Vehicles.xlsx",
+  "file": "Light-Commercial-Vehicles.xlsx",
+  "sha256": "cf4b57367bf16f0cbdcddf53160a9bc8d01fb967eeae120ecd990424c688cdc5",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2017",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Passenger-Cars-2017.xlsx",
+  "file": "Passenger-Cars-2017.xlsx",
+  "sha256": "5a7637f7c3c45a3e5986e075a3513cd6c7ca9e5b3618e4931295abfd7934a980",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2018",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Passenger-Cars-2018.xls",
+  "file": "Passenger-Cars-2018.xls",
+  "sha256": "beb73326c392c50b70aee4014172551670bcd132f54c85aa35a246ee784a8e7e",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2019",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Passenger-Cars-2019.xlsx",
+  "file": "Passenger-Cars-2019.xlsx",
+  "sha256": "200696b0b4c743ad47247786d671d5286ec5a1ce1567fd9672ba71e9f6797c64",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2020",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Passenger-Cars-2020.xlsx",
+  "file": "Passenger-Cars-2020.xlsx",
+  "sha256": "bfff4ca72b7b1ea43d5818d6f17f8fc3f03efde2344ce20e83fed6d7c650cc0e",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars \u2013 Production \u2013 2021",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Passenger-Cars-2021.xlsx",
+  "file": "Passenger-Cars-2021.xlsx",
+  "sha256": "6c449171e3a0478370b3f0a0c541fb17289a700586225506226883fa0bdc3375",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2022",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Passenger-Cars-2022.xlsx",
+  "file": "Passenger-Cars-2022.xlsx",
+  "sha256": "5809158b7d9cb8d89eef6292def2340336cf03549e11fcc18f5f2272fe4d0220",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2023",
+  "url": "https://oica.net/wp-content/uploads/2025/10/Passenger-Cars-2023.xlsx",
+  "file": "Passenger-Cars-2023.xlsx",
+  "sha256": "cd2a2db7ac84090d828138b23285b1ad58bf9071c699a35d46ba314120f7dd8f",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2024",
+  "url": "https://oica.net/wp-content/uploads/2025/10/Passenger-Cars-2024.xlsx",
+  "file": "Passenger-Cars-2024.xlsx",
+  "sha256": "f5c4cb3e3b26953428062e45bcc41a1309c5d461d8423be4c33231b688bd9caf",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2016",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Passenger-cars.xlsx",
+  "file": "Passenger-cars.xlsx",
+  "sha256": "3989b00c310abe990c493d97171e08e04867de5adb9f717be6763805c837ee81",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2014",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Total-2014-Sept.-15.xls",
+  "file": "Total-2014-Sept.-15.xls",
+  "sha256": "0b42d30643effeaa7b53fb68253895f06de7444f17e11a68093cf3c24ff56ffb",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2015",
+  "url": "https://oica.net/wp-content/uploads/2025/11/Total-2015-Q4-March-16.xls",
+  "file": "Total-2015-Q4-March-16.xls",
+  "sha256": "08b7869110e82e8c0e5b7b33fba6cf124a18dd57193e3865863e8d44d6fde2e8",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2007",
+  "url": "https://oica.net/wp-content/uploads/2025/11/all-vehicles-2006-2007.pdf",
+  "file": "all-vehicles-2006-2007.pdf",
+  "sha256": "547cab523f56b58fa1f50f1e4ffb640d07f54edcc768325b13c8c8583d5c4ea7",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2008",
+  "url": "https://oica.net/wp-content/uploads/2025/11/all-vehicles-2007-2008.pdf",
+  "file": "all-vehicles-2007-2008.pdf",
+  "sha256": "120b1df28a59d8c765a4cd1226316b4a4e116754e79d1fe8ff90c71f1da1213c",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2009",
+  "url": "https://oica.net/wp-content/uploads/2025/11/all-vehicles-2008-2009_3.pdf",
+  "file": "all-vehicles-2008-2009_3.pdf",
+  "sha256": "53bcec65d3361616011431aab70c477aea6cd8664afda3af961ce827a964b889",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2010",
+  "url": "https://oica.net/wp-content/uploads/2025/11/all-vehicles-2010_2.pdf",
+  "file": "all-vehicles-2010_2.pdf",
+  "sha256": "b97d9e5bc544c3c3038e192a8b5aae868fbc5c96764690f1601bb6e6a629cd0f",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2011",
+  "url": "https://oica.net/wp-content/uploads/2025/11/all-vehicles-2011.pdf",
+  "file": "all-vehicles-2011.pdf",
+  "sha256": "eb559475d1d69ca1410f30c70a8e02c42dbbe43f9c9fc426c3065fe463a19cab",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2016",
+  "url": "https://oica.net/wp-content/uploads/2025/11/by-country.xlsx",
+  "file": "by-country.xlsx",
+  "sha256": "d17557b8ea28fb326f7cc20603c351c2ad5cc336917911e5f82a7c65e556cce8",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2009",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cars-2008-2009-3.pdf",
+  "file": "cars-2008-2009-3.pdf",
+  "sha256": "c7e80fec811f6c78e921de6e48c3973f20b5ad98c9fe20887db96ffad838f253",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2010",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cars-2010_2.pdf",
+  "file": "cars-2010_2.pdf",
+  "sha256": "2eac093e1a6954ea072f4a800e84e0a9a881eb6a2b1243669787ad95f45d2b81",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2011",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cars-2011.pdf",
+  "file": "cars-2011.pdf",
+  "sha256": "2a39421c51e1cd92a0221cb2ea5843e95b5933d9f6b53d05ecded0f749c13fca",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2012",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cars-2012.xlsx",
+  "file": "cars-2012.xlsx",
+  "sha256": "87bc9d1c73fdd20b7d3d5b4ada07cb837c4ea8862d7a07c4caafbf3d55bc70d4",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2006",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cars.pdf",
+  "file": "cars.pdf",
+  "sha256": "8a95886864f71463ce65f134ee62cd94f813409132ab7ea4ee6c48e8bc67ec33",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2007",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cars2.pdf",
+  "file": "cars2.pdf",
+  "sha256": "c65c1192c0d976b6c08270b6b87b8bd283e5198596f08ddfdfcde6fbc72975ec",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2008",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cars3.pdf",
+  "file": "cars3.pdf",
+  "sha256": "89bf78c9a611be454a3dfe27c9a7cc8e6f505fc309e785bc23bcad2052e564e3",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2006",
+  "url": "https://oica.net/wp-content/uploads/2025/11/country.pdf",
+  "file": "country.pdf",
+  "sha256": "3611163b835091aae1317aaf0639c8295ff934e129ebef43dae14c8dc142eaa7",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "commercial_vehicles",
+  "label": "Commercial Vehicles \u2013 Sales \u2013 (2018-2005)",
+  "url": "https://oica.net/wp-content/uploads/2025/11/cv_sales_2018.xlsx",
+  "file": "cv_sales_2018.xlsx",
+  "sha256": "04c6ff91a1643f939804d211efe0862bdc10e98933ab328a3739bfec52cdf8bf",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "commercial_vehicles",
+  "label": "Commercial vehicles - Sales - 2024",
+  "url": "https://oica.net/wp-content/uploads/2025/10/cv_sales_2024.xlsx",
+  "file": "cv_sales_2024.xlsx",
+  "sha256": "c30227523c49ca8bcbcfbc13b80f0f5df3d6b31b650f6182a94771f5cc600a83",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2007",
+  "url": "https://oica.net/wp-content/uploads/2025/11/lcv-2006-2007.pdf",
+  "file": "lcv-2006-2007.pdf",
+  "sha256": "77c6b032f496ce8b20ff5e9596412b95eedd941decc56fd3574bff41f5b1ff58",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2010",
+  "url": "https://oica.net/wp-content/uploads/2025/11/lcv-2010_2.pdf",
+  "file": "lcv-2010_2.pdf",
+  "sha256": "8bc940b69c2a2e54afd07446a397d2e7ce63f26f65ee08931dabbbcff2005a78",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2011",
+  "url": "https://oica.net/wp-content/uploads/2025/11/lcv-2011.pdf",
+  "file": "lcv-2011.pdf",
+  "sha256": "de203c6642f9ff79a5b4937f487946696507033498b5425c9c7c45e306ed1c80",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2008",
+  "url": "https://oica.net/wp-content/uploads/2025/11/lcv_2007-2008.pdf",
+  "file": "lcv_2007-2008.pdf",
+  "sha256": "9c999c7c9f407805c38b64268657390342ddd2bf4a4e26340aa32c862676134f",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "cars",
+  "label": "Passenger Cars \u2013 Sales \u2013 (2018-2005)",
+  "url": "https://oica.net/wp-content/uploads/2025/11/pc_sales_2018.xlsx",
+  "file": "pc_sales_2018.xlsx",
+  "sha256": "97a60f7f99e12ff655ee9e232c18cc82321f91be56296eb3fff8f10e955e4d2d",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "cars",
+  "label": "Passenger Cars - Sales - 2024",
+  "url": "https://oica.net/wp-content/uploads/2025/10/pc_sales_2024.xlsx",
+  "file": "pc_sales_2024.xlsx",
+  "sha256": "7212ffd581a40cdad6cced40f323f796d5321a02a9afeb70a851ea81531efccd",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2025",
+  "url": "https://oica.net/wp-content/uploads/2025/11/prod-lcv-2025.xlsx",
+  "file": "prod-lcv-2025.xlsx",
+  "sha256": "dba5a7c5adab24da8584bd401d6bd171541465ad2df07fcbb237b8f1991111f4",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2025",
+  "url": "https://oica.net/wp-content/uploads/2025/11/prod-passenger-cars-2025.xlsx",
+  "file": "prod-passenger-cars-2025.xlsx",
+  "sha256": "d94a1d5890deeac31af5a1d53b56e9a835eac41cdb759176aa8b854b40f80016",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2025",
+  "url": "https://oica.net/wp-content/uploads/2025/11/prod-total-2025.xlsx",
+  "file": "prod-total-2025.xlsx",
+  "sha256": "41ce4f486bc68c3a9ba2bdfdb841999015374496a2d2c56c1371867ea7f568ce",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Sales - 2025",
+  "url": "https://oica.net/wp-content/uploads/2026/04/sales-2025.xlsx",
+  "file": "sales-2025.xlsx",
+  "sha256": "fb4e388d4a1dd7431d98f56e26af52076d014fec24e07b82806a1c92be59145b",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "cars",
+  "label": "Passenger Cars - Sales - 2025",
+  "url": "https://oica.net/wp-content/uploads/2026/04/sales-cars-2025.xlsx",
+  "file": "sales-cars-2025.xlsx",
+  "sha256": "f4e52634f837a955e33d76ae4dfd68ed369874ebfb3ce65e6956c6e03dd79a21",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "commercial_vehicles",
+  "label": "Commercial vehicles - Sales - 2025",
+  "url": "https://oica.net/wp-content/uploads/2026/04/sales-cv-2025.xlsx",
+  "file": "sales-cv-2025.xlsx",
+  "sha256": "7a32a6637dd2228f94950635a2ac9e84e2ad2eea04ddb40efde85be92ddd12b7",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2013",
+  "url": "https://oica.net/wp-content/uploads/2025/11/total-2013.xls",
+  "file": "total-2013.xls",
+  "sha256": "c7615144f5e8d35f516d783097a2e37ce66ec10c24a046e589fad79283ffa555",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Sales -\u00a0(2018-2005)",
+  "url": "https://oica.net/wp-content/uploads/2025/11/total_sales_2018.xlsx",
+  "file": "total_sales_2018.xlsx",
+  "sha256": "714700b183865e6ea7671c9aab30ed45ca4dab7d582706e9f673b62605602614",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Sales - 2023",
+  "url": "https://oica.net/wp-content/uploads/2025/10/total_sales_2023.xlsx",
+  "file": "total_sales_2023.xlsx",
+  "sha256": "3e273493136db9940b46e6dcc78c241e63b11f70ac34371d35e5dfb218f9e315",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "sales",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Sales - 2024",
+  "url": "https://oica.net/wp-content/uploads/2025/10/total_sales_2024.xlsx",
+  "file": "total_sales_2024.xlsx",
+  "sha256": "3e273493136db9940b46e6dcc78c241e63b11f70ac34371d35e5dfb218f9e315",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2000",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_cars.pdf",
+  "file": "worldprod_cars.pdf",
+  "sha256": "779b7133663e8edce079fdd12201e92e9c567568cdf9886c8145572f7a77ef49",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2001",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_cars2001.pdf",
+  "file": "worldprod_cars2001.pdf",
+  "sha256": "4ef103946de9b54f7bb8373ffef04dbcc87dc29a78e66ddf56500206587a910d",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2002",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_cars2002.pdf",
+  "file": "worldprod_cars2002.pdf",
+  "sha256": "200fa58f9ddfbdb1bbc83e7b6aa7fc039487cf443f29a546af21c53e0cdfec3b",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2003",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_cars2003.pdf",
+  "file": "worldprod_cars2003.pdf",
+  "sha256": "b2b5654bc4ba7af69be6d37f6e699fe51caf0651b06a7cdfb546aa9c4be86f95",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2000",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_country.pdf",
+  "file": "worldprod_country.pdf",
+  "sha256": "c28e9471218c2368449821e3c062ee46b66b6243f59ebae1792752e394982628",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2001",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_country2001.pdf",
+  "file": "worldprod_country2001.pdf",
+  "sha256": "2ef869eceb26422bd65a55cd3f09fb316b4f1bd75bc9dfc11881a8802b2dc205",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle \u2013 Production - 2002",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_country2002.pdf",
+  "file": "worldprod_country2002.pdf",
+  "sha256": "0ff76909019035401641274d0765e93a33c414f57c4d18ad3dedb2db4c021a97",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2003",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_country2003.pdf",
+  "file": "worldprod_country2003.pdf",
+  "sha256": "50ed161b56b0c32a1646951a37a74d65f43fe2606eb5b6782c8c28754fad3da8",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2000",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_lcv.pdf",
+  "file": "worldprod_lcv.pdf",
+  "sha256": "2cb9e575cfc4e2a896a8c496770fb42585817c9b4c30c680dfa31cf414b447da",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2001",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_lcv2001.pdf",
+  "file": "worldprod_lcv2001.pdf",
+  "sha256": "576406f52959ad272abf38525e615678594e52f05f149d6304ce271a41e81aa0",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2002",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_lightcv2002.pdf",
+  "file": "worldprod_lightcv2002.pdf",
+  "sha256": "b9e8c14e46f3ec06d0006ce878b899fff386aaa7e5bc83bdcb4ff7e343312cc3",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2003",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_lightcv2003.pdf",
+  "file": "worldprod_lightcv2003.pdf",
+  "sha256": "084228660065b9009ea3d72db11578b4f5e214393e077ad888a53399545f7f28",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2006",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldprod_lightveh-2.pdf",
+  "file": "worldprod_lightveh-2.pdf",
+  "sha256": "6a199c28fea3a9d9fbf461b901fd6e9c2e0c632b069218ea9db3b1ee3b6031e1",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2004",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldproduction-lightCV2004.pdf",
+  "file": "worldproduction-lightCV2004.pdf",
+  "sha256": "c313c6c68a723ed798bbb26ca210ad2b63d26960ec58956ced7a38bc0ca320f7",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2004",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldproduction_cars2004.pdf",
+  "file": "worldproduction_cars2004.pdf",
+  "sha256": "98d7da38bb5dc30d537b92d75499a9cbc3127e55dfdcbae94c74541eaffff3ed",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "cars",
+  "label": "Passenger Cars - Production - 2005",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldproduction_cars2005.pdf",
+  "file": "worldproduction_cars2005.pdf",
+  "sha256": "d0fb72b8cd8ff936547abeae775db173bcb56369315fb08f84d1bebe77ca4c3b",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2004",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldproduction_country2004.pdf",
+  "file": "worldproduction_country2004.pdf",
+  "sha256": "85306c861135ee44a6acadfe6a095ba14fb43d42ade33aba4d2197e0861b7711",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "all_vehicles",
+  "label": "World Motor Vehicle - Production - 2005",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldproduction_country2005-2.pdf",
+  "file": "worldproduction_country2005-2.pdf",
+  "sha256": "8cf2ff027a64cfdb067af462e4bbd6cdf5d8cfd0605903177c5df947a2e2c260",
+  "retrieved": "2026-12-10"
+ },
+ {
+  "kind": "production",
+  "type": "light_commercial_vehicles",
+  "label": "Commercial vehicles - Production - 2005",
+  "url": "https://oica.net/wp-content/uploads/2025/11/worldproduction_lightCV2005.pdf",
+  "file": "worldproduction_lightCV2005.pdf",
+  "sha256": "94bf959d78694d6ff0a408168bc079230258676875b61c2cdcb0232c6998ee3f",
+  "retrieved": "2026-12-10"
+ }
+]

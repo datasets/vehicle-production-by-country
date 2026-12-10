@@ -1,0 +1,528 @@
+{
+  "name": "vehicle-production-by-country",
+  "title": "Motor Vehicle Production by Country",
+  "description": "How many cars and commercial vehicles each country builds, and how many are sold, every year. China now makes more than a third of the world's vehicles, up from 3% in 1999.",
+  "status": "monitored",
+  "keywords": [
+    "car production",
+    "vehicle production by country",
+    "motor vehicle production",
+    "car sales by country",
+    "automobile industry",
+    "vehicle registrations",
+    "OICA",
+    "China car production",
+    "commercial vehicles"
+  ],
+  "licenses": [
+    {
+      "name": "OICA All rights reserved",
+      "title": "OICA's legal notice: all reproduction rights reserved; reproduction of site content on any electronic medium prohibited unless expressly authorized. OICA's pricing terms require a paid licence for commercial redistribution.",
+      "path": "https://oica.net/legal-notice/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OICA (International Organization of Motor Vehicle Manufacturers), Production Statistics: world motor vehicle production by country and type, per-year tables",
+      "path": "https://oica.net/production-statistics/"
+    },
+    {
+      "title": "OICA, Sales Statistics: registrations or sales of new vehicles, per-year tables",
+      "path": "https://oica.net/sales-statistics/"
+    },
+    {
+      "title": "OICA, Commercial Use of OICA World Sales and Production Statistics: Pricing Terms (February 2025)",
+      "path": "https://oica.net/wp-content/uploads/2025/11/Commercial-Use-of-OICA-World-Sales-and-Production-Statistics.pdf"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/production-by-country.csv",
+      "name": "production-by-country",
+      "title": "Motor vehicles produced, by country, vehicle type and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year, 1999 to the latest full year.",
+            "constraints": {
+              "minimum": 1999
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, with OICA's spelling harmonised across years (for example Czech Republic and Czechia are both Czechia)."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "vehicle_type",
+            "type": "string",
+            "description": "OICA's vehicle class: 'all_vehicles' (cars, light and heavy commercial vehicles, buses and coaches; OICA's headline total), 'cars' (passenger cars) or 'light_commercial_vehicles'. Heavy trucks and buses are not given separately.",
+            "constraints": {
+              "enum": [
+                "all_vehicles",
+                "cars",
+                "light_commercial_vehicles"
+              ]
+            }
+          },
+          {
+            "name": "units",
+            "type": "integer",
+            "description": "Number of vehicles produced in the country in the year (OICA correspondents survey; OICA estimates for some countries). Countries or years OICA marks N/A or Confidential are absent.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "OICA's coverage qualifier for this country's row in that year, lower-cased, where it is not a full count (for example 'cars only', 'cars and lcv only', 'yearly only'). Blank when the row is a full count."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "country",
+          "vehicle_type"
+        ]
+      }
+    },
+    {
+      "path": "data/production-totals.csv",
+      "name": "production-totals",
+      "title": "OICA's own world totals and regional totals for production, by vehicle type and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year.",
+            "constraints": {
+              "minimum": 1999
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "OICA's region or total row, as OICA labels it ('World total', 'Europe', 'European Union 27 Countries + UK', 'NAFTA', 'Asia-Oceania' and so on). Region definitions changed over the years (the EU grew and lost the UK), so compare a named area across years with care. World total is OICA's own figure; it nets out OICA's double counts, so it is not the plain sum of the country rows."
+          },
+          {
+            "name": "vehicle_type",
+            "type": "string",
+            "description": "OICA's vehicle class: 'all_vehicles' (cars, light and heavy commercial vehicles, buses and coaches; OICA's headline total), 'cars' (passenger cars) or 'light_commercial_vehicles'. Heavy trucks and buses are not given separately.",
+            "constraints": {
+              "enum": [
+                "all_vehicles",
+                "cars",
+                "light_commercial_vehicles"
+              ]
+            }
+          },
+          {
+            "name": "units",
+            "type": "integer",
+            "description": "Vehicles produced in the area in the year.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "'total of the countries shown only' where OICA's table for that year (2000 to 2005) gives only that total."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "area",
+          "vehicle_type"
+        ]
+      }
+    },
+    {
+      "path": "data/sales-by-country.csv",
+      "name": "sales-by-country",
+      "title": "New motor vehicle sales or registrations, by country, vehicle type and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year, 2005 to the latest full year.",
+            "constraints": {
+              "minimum": 2005
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, with OICA's spelling harmonised across years (for example Czech Republic and Czechia are both Czechia)."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "vehicle_type",
+            "type": "string",
+            "description": "'all_vehicles', 'cars' (new passenger car registrations or sales) or 'commercial_vehicles' (OICA's commercial vehicles: light and heavy; in the US and some other markets this includes pickups and SUVs classed as light trucks).",
+            "constraints": {
+              "enum": [
+                "all_vehicles",
+                "cars",
+                "commercial_vehicles"
+              ]
+            }
+          },
+          {
+            "name": "units",
+            "type": "integer",
+            "description": "New vehicles sold or registered in the country in the year (OICA: registrations or sales of new vehicles; many countries are estimates, often rounded to the nearest thousand).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "OICA's coverage qualifier for this country's row in that year, lower-cased, where it is not a full count (for example 'cars only', 'cars and lcv only', 'yearly only'). Blank when the row is a full count."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "country",
+          "vehicle_type"
+        ]
+      }
+    },
+    {
+      "path": "data/sales-totals.csv",
+      "name": "sales-totals",
+      "title": "OICA's own world totals and regional totals for sales, by vehicle type and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year.",
+            "constraints": {
+              "minimum": 2005
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "OICA's region or total row, as OICA labels it ('World total' is OICA's 'All countries/regions'; 'Total OICA members' is the part reported by members' national associations)."
+          },
+          {
+            "name": "vehicle_type",
+            "type": "string",
+            "description": "'all_vehicles', 'cars' (new passenger car registrations or sales) or 'commercial_vehicles' (OICA's commercial vehicles: light and heavy; in the US and some other markets this includes pickups and SUVs classed as light trucks).",
+            "constraints": {
+              "enum": [
+                "all_vehicles",
+                "cars",
+                "commercial_vehicles"
+              ]
+            }
+          },
+          {
+            "name": "units",
+            "type": "integer",
+            "description": "New vehicles sold or registered in the area in the year.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Always blank for sales."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "area",
+          "vehicle_type"
+        ]
+      }
+    },
+    {
+      "path": "data/china-share.csv",
+      "name": "china-share",
+      "title": "China's share of world motor vehicle production, by year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year.",
+            "constraints": {
+              "minimum": 1999
+            }
+          },
+          {
+            "name": "china_units",
+            "type": "integer",
+            "description": "All vehicles produced in China (production-by-country.csv).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "world_units",
+            "type": "integer",
+            "description": "OICA's world total for all vehicles (production-totals.csv, area 'World total').",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "china_share_percent",
+            "type": "number",
+            "description": "china_units as a percentage of world_units, one decimal (computed for this dataset).",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/top-producers-latest.csv",
+      "name": "top-producers-latest",
+      "title": "The ten largest vehicle-producing countries in the latest year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "The latest full year in the data.",
+            "constraints": {
+              "minimum": 1999
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank by all vehicles produced.",
+            "constraints": {
+              "minimum": 1
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "units",
+            "type": "integer",
+            "description": "All vehicles produced.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "units_millions",
+            "type": "number",
+            "description": "units in millions, one decimal (for chart labels).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_of_world_percent",
+            "type": "number",
+            "description": "Percentage of OICA's world total, one decimal.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "OICA's coverage qualifier for this country's row in that year, lower-cased, where it is not a full count (for example 'cars only', 'cars and lcv only', 'yearly only'). Blank when the row is a full count."
+          }
+        ],
+        "primaryKey": [
+          "rank"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "china-share",
+      "title": "China's share of world vehicle production",
+      "description": "China builds more than a third of the world's motor vehicles, up from 3% in 1999: about 1.8 million of 56 million then, and 34.5 million of 96 million in 2025. Its share passed 20% in 2009 and has risen almost every year since.",
+      "resourceName": "china-share",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d"
+        },
+        "y": {
+          "domain": [
+            0,
+            40
+          ],
+          "grid": true,
+          "label": "% of world production"
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "v": 33.3
+              }
+            ],
+            "y": "v",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1999,
+                "china_share_percent": 33.3,
+                "label": "one third"
+              }
+            ],
+            "x": "year",
+            "y": "china_share_percent",
+            "text": "label",
+            "dy": -6,
+            "textAnchor": "start",
+            "dx": 4
+          },
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "china_share_percent",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "china_share_percent",
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1999,
+                "china_share_percent": 3.3,
+                "label": "1999: 3%"
+              }
+            ],
+            "x": "year",
+            "y": "china_share_percent",
+            "text": "label",
+            "dy": -10,
+            "textAnchor": "start",
+            "dx": 4
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "china_share_percent": 35.8,
+                "label": "2025: 36%"
+              }
+            ],
+            "x": "year",
+            "y": "china_share_percent",
+            "text": "label",
+            "dy": -12,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "name": "top-producers-latest",
+      "title": "Largest vehicle producers, 2025",
+      "description": "Cars, vans, trucks and buses built in 2025. China made about 34.5 million, more than the next five countries combined (the United States, Japan, India, Germany and South Korea, about 33 million). Germany's figure counts cars only.",
+      "resourceName": "top-producers-latest",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 100,
+        "x": {
+          "domain": [
+            0,
+            40
+          ],
+          "label": "Million vehicles"
+        },
+        "y": {
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "units_millions",
+            "y": "country",
+            "fill": "#111827",
+            "sort": {
+              "y": "-x"
+            }
+          },
+          {
+            "type": "text",
+            "x": "units_millions",
+            "y": "country",
+            "text": "units_millions",
+            "textAnchor": "start",
+            "dx": 4
+          }
+        ]
+      }
+    }
+  ]
+}
