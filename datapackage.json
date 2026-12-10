@@ -508,7 +508,8 @@
             "type": "barX",
             "x": "units_millions",
             "y": "country",
-            "fill": "#111827"
+            "fill": "#111827",
+            "sort": "units_millions"
           },
           {
             "type": "text",
