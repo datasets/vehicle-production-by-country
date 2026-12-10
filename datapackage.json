@@ -16,7 +16,7 @@
   ],
   "licenses": [
     {
-      "name": "OICA All rights reserved",
+      "name": "OICA terms",
       "title": "OICA's legal notice: all reproduction rights reserved; reproduction of site content on any electronic medium prohibited unless expressly authorized. OICA's pricing terms require a paid licence for commercial redistribution.",
       "path": "https://oica.net/legal-notice/"
     }
@@ -508,10 +508,7 @@
             "type": "barX",
             "x": "units_millions",
             "y": "country",
-            "fill": "#111827",
-            "sort": {
-              "y": "-x"
-            }
+            "fill": "#111827"
           },
           {
             "type": "text",
