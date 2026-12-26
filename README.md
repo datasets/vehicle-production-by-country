@@ -7,7 +7,7 @@ China built about 34.5 million motor vehicles in 2025, 36% of the world's 96 mil
 - **World output is back near its peak.** About 96 million vehicles in 2025, just under the 97 million of 2018 and 2017. It fell by a sixth in 2020, to 77 million.
 - **India has gone from also-ran to fourth.** 0.8 million vehicles in 2000, 6.5 million in 2025.
 - **The old producers are making fewer.** The United States built 12.8 million in 2000 and 10.2 million in 2025; Japan peaked at 11.6 million in 2007 and made 8.4 million in 2025.
-- **China is also the biggest market.** It registered 34.4 million new vehicles in 2025, the United States 16.7 million and India 5.5 million, out of about 100 million worldwide.
+- **China is also the biggest market.** About 27 million new vehicles were sold there in 2025, against 16.7 million in the United States and 5.5 million in India. OICA's own figure for China, 34.4 million, is what makers in China sold, including the [7.1 million they exported](https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_4c5ed7009d21485da32b2a01abcf2819.html).
 
 ## Data
 
@@ -29,6 +29,7 @@ Country names are harmonised across years (Czech Republic and Czechia are both C
 - **Later releases revise earlier years.** For each year this dataset uses OICA's latest table that contains it. OICA estimates some countries, and figures it marks N/A or Confidential are left out, so country coverage changes over time: in the all-vehicles tables Ukraine's rows stop after 2021 and Belarus's after 2022 (some car and light commercial rows run later).
 - **A jump in China in 2009.** OICA's tables show China at 9.3 million in 2008 and 13.8 million in 2009. The dataset keeps the figures as published.
 - **Sales are registrations or estimates.** Many countries' sales figures are estimates rounded to the nearest thousand.
+- **China's sales include exports.** OICA uses the Chinese makers' total sales, not vehicles registered in China. Exported vehicles are probably counted again where they are registered, so OICA's world sales total is likely to be too high too. Exports were small until 2021.
 - **Region names change.** The EU grew from 15 to 27 members and lost the UK, and OICA relabels its regions, so compare a named region across years with care. Use the country rows for long series.
 - **Years before 1999 are not here.** OICA's per-country tables start in 1999 for production and 2005 for sales; its 1999 cars and vans by manufacturer table is not by country.
 

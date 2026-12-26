@@ -195,7 +195,7 @@
           {
             "name": "units",
             "type": "integer",
-            "description": "New vehicles sold or registered in the country in the year (OICA: registrations or sales of new vehicles; many countries are estimates, often rounded to the nearest thousand).",
+            "description": "New vehicles sold or registered in the country in the year (OICA: registrations or sales of new vehicles; many countries are estimates, often rounded to the nearest thousand). For China this is makers' total sales, exports included.",
             "constraints": {
               "minimum": 0
             }
