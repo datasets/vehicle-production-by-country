@@ -462,7 +462,7 @@
             "x": "year",
             "y": "china_share_percent",
             "text": "label",
-            "dy": -10,
+            "dy": -24,
             "textAnchor": "start",
             "dx": 4
           },
