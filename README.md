@@ -9,6 +9,10 @@ China built about 34.5 million motor vehicles in 2025, 36% of the world's 96 mil
 - **The old producers are making fewer.** The United States built 12.8 million in 2000 and 10.2 million in 2025; Japan peaked at 11.6 million in 2007 and made 8.4 million in 2025.
 - **China is also the biggest market.** About 27 million new vehicles were sold there in 2025, against 16.7 million in the United States and 5.5 million in India. OICA's own figure for China, 34.4 million, is what makers in China sold, including the [7.1 million they exported](https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_4c5ed7009d21485da32b2a01abcf2819.html).
 
+## Stories from this data
+
+- [Why is the world filling up with Chinese cars?](https://datahub.io/blog/china-car-factory): Britain, Brazil, Russia and Australia are taking Chinese cars by the hundred thousand. Part of the reason is that the cars are good and cheap. The other part is what happened to drivers in China.
+
 ## Data
 
 All figures are from OICA's annual tables, taken from its correspondents' surveys of national industry associations. One row per country, year and vehicle type; OICA's own totals are kept separately.
